@@ -1,4 +1,19 @@
-/.DS_Store
-/C:\Users\User\Desktop\kleplace.log
-/STM32F411_devboard-backups
-/~STM32F411_devboard.kicad_pro.lck
+# Visible files & folders in STM32F411_devboard to ignore
+*-backups/
+~*.lck
+*.kicad_prl
+*.log
+
+# KiCad temporary, cache & hidden history files
+.history/
+fp-info-cache
+*.000
+*.bak
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+\#auto_saved_files#
+*kleplace.log
+
+# macOS Finder metadata
+.DS_Store
